@@ -2,23 +2,34 @@
   import { geoMercator, geoPath, json } from "d3";
   import { select, selectAll } from "d3-selection";
   import { onMount } from "svelte";
-  // import * as data from "../data/trx_geocatalogue"
+  import geojsonUrl from "../data/trx_geocatalogue.geojson?url";
 
-  const geojsonPath = "../data/trx_geocatalogue.geojson";
-  let geojson = {}; 
+  let props = $props();
+  let width = $derived(props.width); 
+  let height = $derived(props.height); 
 
   onMount(() => {
     let svg = select("#chart-container");
 
-    json(geojsonPath).then((data) => (geojson = data))
+    json(geojsonUrl)
+      .then((data) => {
+        console.log(data);
+        let projection = geoMercator().fitSize(
+          [width, height],
+          data,
+        );
+        let geoGenerator = geoPath(projection);
 
-    console.log(geojson)
-
-  
-
-    const projection = geoMercator();
-    let geoGenerator = geoPath(projection);
-
-
+        svg
+          .selectAll("path")
+          .data(data.features)
+          .join("path")
+          .attr("d", geoGenerator)
+          .attr("stroke", "white")
+          .attr("stroke-width", 0.3);
+      })
+      .catch((error) => console.error("Could not load GeoJSON:", error));
   });
 </script>
+
+

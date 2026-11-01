@@ -7,7 +7,7 @@
 <main bind:clientWidth={width} bind:clientHeight={height}>
   <svg {width} {height} id="chart-container"> </svg>
 
-  <Map />
+  <Map width= {width} height = {height}/>
 </main>
 
 <style>
