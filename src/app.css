@@ -50,9 +50,28 @@
   }
 }
 
+.titles{
+  position: absolute; 
+  justify-content: left;
+  padding:  1rem 3rem;
+}
+
+.map{
+  position:absolute; 
+  padding: 2rem 0rem;
+  
+}
+
 body {
   margin: 0;
 }
+
+main {
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+
+  }
 
 h1,
 h2 {
@@ -85,7 +104,6 @@ p {
 
 
 #app {
-  width: 1126px;
   max-width: 100%;
   margin: 0 auto;
   text-align: center;
