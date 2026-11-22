@@ -57,10 +57,20 @@
 }
 
 .map{
-  position:absolute; 
+  position:relative; 
   padding: 2rem 0rem;
   
 }
+
+.tooltip{
+  position: absolute; 
+  background-color: white;
+  color: var(--accent);
+  font-size: 12px;
+  padding: 1em;
+  /* max-width: 2em;  */
+}
+
 
 body {
   margin: 0;

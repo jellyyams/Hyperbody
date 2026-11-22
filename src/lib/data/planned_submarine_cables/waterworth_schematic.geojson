@@ -1,0 +1,509 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Myrtle Beach - Fortaleza",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -78.887,
+      33.689
+     ],
+     [
+      -67.197,
+      28.928
+     ],
+     [
+      -56.061,
+      22.754
+     ],
+     [
+      -46.781,
+      13.96
+     ],
+     [
+      -38.058,
+      1.484
+     ],
+     [
+      -38.527,
+      -3.732
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Fortaleza - South Africa - Indian Ocean junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -38.527,
+      -3.732
+     ],
+     [
+      -34.717,
+      -3.893
+     ],
+     [
+      -26.365,
+      -9.602
+     ],
+     [
+      -13.373,
+      -18.061
+     ],
+     [
+      -0.381,
+      -25.964
+     ],
+     [
+      10.755,
+      -31.493
+     ],
+     [
+      18.4,
+      -33.8
+     ],
+     [
+      23.747,
+      -36.414
+     ],
+     [
+      29.315,
+      -35.815
+     ],
+     [
+      30.88,
+      -30.05
+     ],
+     [
+      39.523,
+      -29.575
+     ],
+     [
+      46.019,
+      -29.414
+     ],
+     [
+      57.526,
+      -23.776
+     ],
+     [
+      65.507,
+      -11.971
+     ],
+     [
+      75.344,
+      -6.48
+     ],
+     [
+      77.942,
+      0.557
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Junction - Mumbai",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.942,
+      0.557
+     ],
+     [
+      77.2,
+      4.263
+     ],
+     [
+      74.23,
+      9.785
+     ],
+     [
+      73.302,
+      13.96
+     ],
+     [
+      72.878,
+      19.076
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Junction - Chennai",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.27,
+      13.083
+     ],
+     [
+      82.768,
+      9.785
+     ],
+     [
+      85.366,
+      4.818
+     ],
+     [
+      89.635,
+      -2.597
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Junction link",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.942,
+      0.557
+     ],
+     [
+      82.211,
+      1.299
+     ],
+     [
+      85.923,
+      -1.67
+     ],
+     [
+      89.635,
+      -2.597
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Junction - Penang",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      100.329,
+      5.414
+     ],
+     [
+      96.131,
+      3.523
+     ],
+     [
+      92.419,
+      0.186
+     ],
+     [
+      89.635,
+      -2.597
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Junction - Darwin",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      89.635,
+      -2.597
+     ],
+     [
+      91.491,
+      -7.216
+     ],
+     [
+      95.203,
+      -10.88
+     ],
+     [
+      105.411,
+      -11.79
+     ],
+     [
+      116.547,
+      -11.971
+     ],
+     [
+      125.827,
+      -12.696
+     ],
+     [
+      130.845,
+      -12.463
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Project Waterworth",
+    "segment": "Darwin - Los Angeles (Pacific)",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       130.845,
+       -12.463
+      ],
+      [
+       136.963,
+       -10.88
+      ],
+      [
+       142.531,
+       -10.151
+      ],
+      [
+       148.099,
+       -12.877
+      ],
+      [
+       162.019,
+       -13.058
+      ],
+      [
+       170.742,
+       -10.516
+      ],
+      [
+       175.939,
+       -2.597
+      ],
+      [
+       180.0,
+       2.865
+      ]
+     ],
+     [
+      [
+       -180.0,
+       2.865
+      ],
+      [
+       -179.236,
+       3.893
+      ],
+      [
+       -167.421,
+       17.176
+      ],
+      [
+       -161.853,
+       22.24
+      ],
+      [
+       -147.005,
+       29.897
+      ],
+      [
+       -127.517,
+       32.593
+      ],
+      [
+       -118.244,
+       34.052
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Myrtle Beach, SC, USA",
+    "country": "USA",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.887,
+     33.689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Fortaleza, Brazil",
+    "country": "Brazil",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -38.527,
+     -3.732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "TBD South Africa (Western Cape, approx.)",
+    "country": "South Africa",
+    "kind": "landing_point",
+    "note": "site TBD; position traced from map"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4,
+     -33.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Amanzimtoti, South Africa",
+    "country": "South Africa",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.88,
+     -30.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Mumbai, India",
+    "country": "India",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.878,
+     19.076
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Chennai, India",
+    "country": "India",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.27,
+     13.083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Penang, Malaysia",
+    "country": "Malaysia",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.329,
+     5.414
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Darwin, NT, Australia",
+    "country": "Australia",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.845,
+     -12.463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Los Angeles, CA, USA",
+    "country": "USA",
+    "kind": "landing_point",
+    "note": "named by user"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.244,
+     34.052
+    ]
+   }
+  }
+ ]
+}

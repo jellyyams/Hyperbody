@@ -6,16 +6,15 @@
   let props = $props();
 
   onMount(() => {
-    let tooltip = select("svg").append("g");
+    let tooltip = select("#tooltip")
+      .style("pointer-events", "none")
+      .style("display", "none");
 
-    tooltip.append("text")
-    .attr("color", "white")
-    .attr('x', 0)
-    .attr('y', 0)
-    .text("Hello")
-
-
-
-
+    // tooltip
+    //   .append("text")
+    //   .attr("fill", "white")
+    //   .attr("x", 0)
+    //   .attr("y", 0)
+    //   .text("Hello");
   });
 </script>
