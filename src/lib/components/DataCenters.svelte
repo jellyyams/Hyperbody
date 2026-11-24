@@ -1,38 +1,38 @@
 <script>
-  import { geoPath, json } from "d3";
-  import { select, selectAll } from "d3-selection";
+  import { json } from "d3";
+  import { select } from "d3-selection";
   import { onMount } from "svelte";
-  import terrestrial_url from "../data/trx_geocatalogue.geojson?url";
   import datacenter_url from "../data/datacenters.geojson?url";
 
   let { projection } = $props();
+  let features = $state([]);
 
   onMount(() => {
-    let svg = select("#chart-container");
-    let tooltip = select("#tooltip");
-
-    let mapBounds = svg.node().parentElement.getBoundingClientRect();
-
     json(datacenter_url)
       .then((data) => {
-        let geoGenerator = geoPath(projection);
-
-        svg
-          .selectAll("circle")
-          .data(data.features)
-          .join("circle")
-          .attr("className", "datacenters")
-          .attr("cx", function (d) {
-            return projection(d.geometry.coordinates)[0];
-          })
-          .attr("cy", function (d) {
-            return projection(d.geometry.coordinates)[1];
-          })
-          .attr("r", 1)
-          .attr("stroke-width", 1)
-          .attr("fill", "red");
-  
+        features = data.features;
       })
-      .catch((error) => console.error("Could not load GeoJSON:", error));
+      .catch((error) =>
+        console.error("Could not load data center GeoJSON:", error),
+      );
+  });
+
+  $effect(() => {
+    if (!projection || features.length === 0) return;
+
+    const svg = select("#chart-container");
+
+    svg
+      .selectAll("circle.datacenter")
+      .data(features)
+      .join("circle")
+      .attr("class", "datacenter")
+      .attr("cx", (d) => projection(d.geometry.coordinates)[0])
+      .attr("cy", (d) => projection(d.geometry.coordinates)[1])
+      .attr("r", 1)
+      .attr("stroke-width", 1)
+      .attr("fill", "red");
+
+    return () => svg.selectAll("circle.datacenter").remove();
   });
 </script>
