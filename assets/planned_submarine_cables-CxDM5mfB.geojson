@@ -1,0 +1,1639 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Myrtle Beach - Fortaleza",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -78.887,
+      33.689
+     ],
+     [
+      -67.194,
+      28.881
+     ],
+     [
+      -56.058,
+      22.702
+     ],
+     [
+      -46.778,
+      13.902
+     ],
+     [
+      -38.054,
+      1.419
+     ],
+     [
+      -38.527,
+      -3.732
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Fortaleza - South Africa - Indian Ocean junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -38.527,
+      -3.732
+     ],
+     [
+      -34.713,
+      -3.96
+     ],
+     [
+      -26.361,
+      -9.671
+     ],
+     [
+      -13.369,
+      -18.13
+     ],
+     [
+      -0.377,
+      -26.033
+     ],
+     [
+      10.76,
+      -31.56
+     ],
+     [
+      18.4,
+      -33.8
+     ],
+     [
+      23.752,
+      -36.48
+     ],
+     [
+      29.32,
+      -35.881
+     ],
+     [
+      30.88,
+      -30.05
+     ],
+     [
+      39.528,
+      -29.643
+     ],
+     [
+      46.024,
+      -29.482
+     ],
+     [
+      57.532,
+      -23.846
+     ],
+     [
+      65.513,
+      -12.04
+     ],
+     [
+      75.35,
+      -6.548
+     ],
+     [
+      77.948,
+      0.491
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Junction - Mumbai",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.948,
+      0.491
+     ],
+     [
+      77.206,
+      4.199
+     ],
+     [
+      74.236,
+      9.724
+     ],
+     [
+      73.308,
+      13.902
+     ],
+     [
+      72.878,
+      19.076
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Junction - Chennai",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      80.27,
+      13.083
+     ],
+     [
+      82.774,
+      9.724
+     ],
+     [
+      85.372,
+      4.754
+     ],
+     [
+      89.641,
+      -2.663
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Junction link",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      77.948,
+      0.491
+     ],
+     [
+      82.217,
+      1.233
+     ],
+     [
+      85.929,
+      -1.736
+     ],
+     [
+      89.641,
+      -2.663
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Junction - Penang",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      100.329,
+      5.414
+     ],
+     [
+      96.137,
+      3.459
+     ],
+     [
+      92.425,
+      0.12
+     ],
+     [
+      89.641,
+      -2.663
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Junction - Darwin",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      89.641,
+      -2.663
+     ],
+     [
+      91.497,
+      -7.285
+     ],
+     [
+      95.209,
+      -10.949
+     ],
+     [
+      105.417,
+      -11.859
+     ],
+     [
+      116.554,
+      -12.04
+     ],
+     [
+      125.834,
+      -12.766
+     ],
+     [
+      130.845,
+      -12.463
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "segment": "Darwin - Los Angeles (Pacific)",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       130.845,
+       -12.463
+      ],
+      [
+       136.97,
+       -10.949
+      ],
+      [
+       142.538,
+       -10.219
+      ],
+      [
+       148.106,
+       -12.946
+      ],
+      [
+       162.026,
+       -13.127
+      ],
+      [
+       170.75,
+       -10.584
+      ],
+      [
+       175.947,
+       -2.663
+      ],
+      [
+       180.0,
+       2.79
+      ]
+     ],
+     [
+      [
+       -180.0,
+       2.79
+      ],
+      [
+       -179.228,
+       3.829
+      ],
+      [
+       -167.42,
+       17.12
+      ],
+      [
+       -161.852,
+       22.187
+      ],
+      [
+       -147.003,
+       29.851
+      ],
+      [
+       -127.515,
+       32.55
+      ],
+      [
+       -118.244,
+       34.052
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Myrtle Beach, SC, USA",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.887,
+     33.689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Fortaleza, Brazil",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -38.527,
+     -3.732
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "TBD South Africa (Western Cape, approx.)",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.4,
+     -33.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Amanzimtoti, South Africa",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     30.88,
+     -30.05
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Mumbai, India",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     72.878,
+     19.076
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Chennai, India",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.27,
+     13.083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Penang, Malaysia",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.329,
+     5.414
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Darwin, NT, Australia",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     130.845,
+     -12.463
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Project Waterworth",
+    "name": "Los Angeles, CA, USA",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -118.244,
+     34.052
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "segment": "Machilipatnam - junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      81.139,
+      16.19
+     ],
+     [
+      81.916,
+      15.599
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "segment": "Junction - Chennai",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      81.916,
+      15.599
+     ],
+     [
+      81.587,
+      13.39
+     ],
+     [
+      80.27,
+      13.083
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "segment": "Junction - Morib junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      81.916,
+      15.599
+     ],
+     [
+      83.781,
+      14.327
+     ],
+     [
+      88.499,
+      13.731
+     ],
+     [
+      90.32,
+      12.534
+     ],
+     [
+      92.01,
+      10.556
+     ],
+     [
+      93.217,
+      9.735
+     ],
+     [
+      99.405,
+      4.555
+     ],
+     [
+      100.392,
+      3.088
+     ],
+     [
+      101.292,
+      2.299
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "segment": "Morib spur",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      101.292,
+      2.299
+     ],
+     [
+      101.44,
+      2.745
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "segment": "Morib junction - Tuas",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      101.292,
+      2.299
+     ],
+     [
+      102.433,
+      1.817
+     ],
+     [
+      103.64,
+      1.32
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "name": "Chennai, India",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.27,
+     13.083
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "name": "Machilipatnam, India",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     81.139,
+     16.19
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "name": "Morib, Malaysia",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.44,
+     2.745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "I-2SEA",
+    "name": "Tuas, Singapore",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.64,
+     1.32
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Fastnet",
+    "segment": "Ocean City - Owenahincha",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -75.085,
+      38.336
+     ],
+     [
+      -74.03,
+      38.94
+     ],
+     [
+      -71.084,
+      40.262
+     ],
+     [
+      -68.094,
+      40.83
+     ],
+     [
+      -61.148,
+      41.787
+     ],
+     [
+      -50.156,
+      43.724
+     ],
+     [
+      -44.792,
+      45.23
+     ],
+     [
+      -39.385,
+      46.666
+     ],
+     [
+      -23.293,
+      50.363
+     ],
+     [
+      -15.995,
+      50.279
+     ],
+     [
+      -10.631,
+      50.391
+     ],
+     [
+      -8.96,
+      51.57
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Fastnet",
+    "name": "Ocean City, MD, USA",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.085,
+     38.336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Fastnet",
+    "name": "Owenahincha, Ireland",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.96,
+     51.57
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Nuvem",
+    "segment": "Myrtle Beach - Sines",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -78.887,
+      33.689
+     ],
+     [
+      -73.785,
+      32.579
+     ],
+     [
+      -68.683,
+      31.984
+     ],
+     [
+      -64.88,
+      32.25
+     ],
+     [
+      -61.91,
+      31.835
+     ],
+     [
+      -50.035,
+      33.39
+     ],
+     [
+      -32.443,
+      36.42
+     ],
+     [
+      -25.582,
+      37.683
+     ],
+     [
+      -24.79,
+      38.514
+     ],
+     [
+      -23.383,
+      38.583
+     ],
+     [
+      -11.332,
+      38.1
+     ],
+     [
+      -8.869,
+      37.956
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Nuvem",
+    "name": "Myrtle Beach, SC, USA",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -78.887,
+     33.689
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Nuvem",
+    "name": "Annie's Bay, Bermuda",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -64.88,
+     32.25
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Nuvem",
+    "name": "Sao Miguel, Azores, Portugal",
+    "kind": "landing_point",
+    "position": "traced from map"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -25.582,
+     37.683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Nuvem",
+    "name": "Sines, Portugal",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -8.869,
+     37.956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "segment": "Northern Mariana Islands - Guam",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      145.75,
+      15.2
+     ],
+     [
+      144.79,
+      13.44
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "segment": "Guam - French Polynesia (North Pacific)",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "MultiLineString",
+    "coordinates": [
+     [
+      [
+       144.79,
+       13.44
+      ],
+      [
+       151.457,
+       9.587
+      ],
+      [
+       167.773,
+       7.679
+      ],
+      [
+       180.0,
+       2.945
+      ]
+     ],
+     [
+      [
+       -180.0,
+       2.945
+      ],
+      [
+       -179.596,
+       2.789
+      ],
+      [
+       -168.192,
+       -9.621
+      ],
+      [
+       -156.262,
+       -13.914
+      ],
+      [
+       -149.42,
+       -17.53
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "segment": "French Polynesia - Chile (South Pacific)",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -149.42,
+      -17.53
+     ],
+     [
+      -149.3,
+      -17.83
+     ],
+     [
+      -106.262,
+      -25.452
+     ],
+     [
+      -71.876,
+      -33.095
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "name": "TBD Chile (approx.)",
+    "kind": "landing_point",
+    "position": "traced from map"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -71.876,
+     -33.095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "name": "Faratea, French Polynesia",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -149.3,
+     -17.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "name": "Papenoo, French Polynesia",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -149.42,
+     -17.53
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "name": "TBD Guam",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     144.79,
+     13.44
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "Halaihai",
+    "name": "TBD Northern Mariana Islands (Saipan, approx.)",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     145.75,
+     15.2
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Changi - Singapore junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      103.99,
+      1.33
+     ],
+     [
+      104.648,
+      2.133
+     ],
+     [
+      105.13,
+      2.922
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Batam spur",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      103.98,
+      1.12
+     ],
+     [
+      104.648,
+      2.133
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Sedili spur",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      104.12,
+      1.93
+     ],
+     [
+      104.648,
+      2.133
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Singapore junction - Brunei junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      105.13,
+      2.922
+     ],
+     [
+      108.288,
+      4.672
+     ],
+     [
+      110.131,
+      5.415
+     ],
+     [
+      111.359,
+      6.201
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Mumong spur",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      111.359,
+      6.201
+     ],
+     [
+      113.113,
+      5.677
+     ],
+     [
+      114.253,
+      4.76
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Brunei junction - Luzon junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      111.359,
+      6.201
+     ],
+     [
+      116.622,
+      8.983
+     ],
+     [
+      118.99,
+      12.344
+     ],
+     [
+      118.683,
+      15.241
+     ],
+     [
+      118.771,
+      17.847
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Luna spur",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      118.727,
+      17.052
+     ],
+     [
+      120.37,
+      16.86
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Luzon junction - Taiwan",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      118.771,
+      17.847
+     ],
+     [
+      120.175,
+      19.012
+     ],
+     [
+      120.657,
+      21.481
+     ],
+     [
+      121.227,
+      21.563
+     ],
+     [
+      122.324,
+      22.295
+     ],
+     [
+      122.763,
+      24.189
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Dawu spur",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      120.657,
+      21.481
+     ],
+     [
+      120.876,
+      22.457
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Wujie spur",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      122.763,
+      24.189
+     ],
+     [
+      121.798,
+      24.748
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Taiwan - East China Sea junction",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      122.763,
+      24.189
+     ],
+     [
+      125.394,
+      27.854
+     ],
+     [
+      128.903,
+      29.927
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Gunsan branch",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      128.903,
+      29.927
+     ],
+     [
+      127.368,
+      30.609
+     ],
+     [
+      125.482,
+      34.164
+     ],
+     [
+      126.71,
+      35.97
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "segment": "Japan branch",
+    "kind": "route",
+    "accuracy": "schematic"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      128.903,
+      29.927
+     ],
+     [
+      130.438,
+      29.241
+     ],
+     [
+      135.044,
+      29.011
+     ],
+     [
+      137.763,
+      29.775
+     ],
+     [
+      138.991,
+      30.534
+     ],
+     [
+      140.307,
+      32.478
+     ],
+     [
+      140.746,
+      32.884
+     ],
+     [
+      140.088,
+      34.236
+     ],
+     [
+      139.956,
+      35.102
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Changi, Singapore",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.99,
+     1.33
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Batam, Indonesia",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     103.98,
+     1.12
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Sedili, Malaysia",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     104.12,
+     1.93
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Mumong, Brunei",
+    "kind": "landing_point",
+    "position": "traced from map"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     114.253,
+     4.76
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Luna, Philippines",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.37,
+     16.86
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Dawu, Taiwan",
+    "kind": "landing_point",
+    "position": "traced from map"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.876,
+     22.457
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Wujie, Taiwan",
+    "kind": "landing_point",
+    "position": "traced from map"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     121.798,
+     24.748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Gunsan, South Korea",
+    "kind": "landing_point",
+    "position": "place coordinates"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     126.71,
+     35.97
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cable": "AUG East",
+    "name": "Wada, Japan",
+    "kind": "landing_point",
+    "position": "traced from map"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.956,
+     35.102
+    ]
+   }
+  }
+ ]
+}
