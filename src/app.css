@@ -5,8 +5,8 @@
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
   --accent: #ecf74f;
-  --accent-bg: rgb(51, 206, 141);
-  --accent-border: rgba(170, 59, 255, 0.5);
+  --accent-bg: rgb(219, 45, 18);
+  --accent-border: rgb(60, 164, 255);
   --social-bg: rgba(244, 243, 236, 0.5);
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
@@ -26,17 +26,35 @@
 }
 
 .land_visible_planned {
-  stroke: orange;
-  stroke-width: 0.6;
+  stroke: var(--text-h);
+  stroke-width: 0.8;
 }
-.land_visible_construction {
-  stroke: red;
-  stroke-width: 0.6;
+.subplanned_visible {
+  stroke: var(--accent);
+  stroke-width: 0.8;
+  fill: none;
 }
-.land_visible_built {
+
+.subplanned_hovered {
+   stroke: var(--accent-bg);
+  stroke-width: 1;
+  fill: none;
+
+}
+
+.land_visible_built{
   stroke: white;
-  stroke-width: 0.2;
+  stroke-width: 0.3;
   opacity: 0.5;
+  fill: none;
+}
+
+.legend_land_visible_built{
+  stroke: white;
+  stroke-width: 0.7;
+  opacity: 1;
+  fill: none;
+
 }
 
 .kosugi-maru-regular {
@@ -86,19 +104,47 @@
   height: 100%;
 }
 
+.legend {
+  width: auto; 
+  height: auto;
+  max-height: 9rem;
+  border: 1px solid #e5e4e7; 
+  color:#fefefe; 
+  position: absolute;
+  bottom: 1rem;
+  left:1rem;
+  font-family: 'Lucida Sans', sans-serif;
+} 
+
+.legend-title {
+  fill: #fefefe;
+  font-size: 16px;
+}
+
+.legend-label {
+  fill: #fefefe;
+  font-size: 11px;
+}
+
+.datacenter{
+  stroke-width: 1;
+  fill: red; 
+}
+
 .tooltip{
   position: absolute; 
   background-color: white;
-  color: var(--accent);
+  color: var(--bg);
   font-size: 12px;
   padding: 1em;
+  font-family: 'Lucida Sans', sans-serif;
   /* max-width: 2em;  */
 }
 
 .info_panel {
   flex: 0 0 25%;
   height: 80%;
-  border-left: #fff 2px solid;
+  border-left: #fff 1px solid;
   /* background-color: #eceacf; */
   text-align: left;
   padding: 0 2rem;

@@ -7,6 +7,8 @@
   import DataCenters from "./lib/components/DataCenters.svelte";
   import submarine_url from "./lib/data/submarine_cables.geojson?url";
   import PlannedSubmarineCables from "./lib/components/PlannedSubmarineCables.svelte";
+  import Legend from "./lib/components/Legend.svelte"; 
+  import Zoom from "./lib/components/Zoom.svelte";
   import data from "./lib/data/story.json";
   import collage from "./assets/collage.png";
 
@@ -70,19 +72,25 @@
       {/if}
 
       {#if projection && activeStep >= 1}
-        <svg {width} {height} id="chart-container"></svg>
+        <svg {width} {height} id="chart-container">
+          <g id="map-layers">
+            <CablePaths {projection} />
+            <Tooltip />
+            {#if activeStep >= 2}
+              <Submarine projection={projection} allowHover={activeStep === 2} />
+            {/if}
+            {#if activeStep >= 3}
+              <PlannedSubmarineCables projection={projection} allowHover={activeStep === 3}/>
+            {/if}
+            {#if activeStep >= 4}
+              <DataCenters projection={projection}/>
+            {/if}
+          </g>
+          <Zoom />
+        </svg>
         <div id="tooltip" class="tooltip"></div>
-        <CablePaths {projection} />
-        <Tooltip />
-        {#if activeStep >= 2}
-          <Submarine {projection} />
-        {/if}
-        {#if activeStep >= 3}
-          <PlannedSubmarineCables {projection} />
-        {/if}
-        {#if activeStep >= 4}
-          <DataCenters {projection} />
-        {/if}
+        <svg id="legend" class="legend"></svg>
+        <Legend include_data_center={activeStep >= 4} include_subplanned = {activeStep >= 3} />
       {/if}
     </div>
 

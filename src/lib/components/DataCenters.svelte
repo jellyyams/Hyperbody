@@ -1,5 +1,5 @@
 <script>
-  import { json } from "d3";
+  import { geoPath, json } from "d3";
   import { select } from "d3-selection";
   import { onMount } from "svelte";
   import datacenter_url from "../data/datacenters.geojson?url";
@@ -20,19 +20,20 @@
   $effect(() => {
     if (!projection || features.length === 0) return;
 
-    const svg = select("#chart-container");
+    const svg = select("#map-layers");
+    const geoGenerator = geoPath(projection).pointRadius(1);
+    const featureCollection = {
+      type: "FeatureCollection",
+      features,
+    };
 
     svg
-      .selectAll("circle.datacenter")
-      .data(features)
-      .join("circle")
+      .selectAll("path.datacenter")
+      .data([featureCollection])
+      .join("path")
       .attr("class", "datacenter")
-      .attr("cx", (d) => projection(d.geometry.coordinates)[0])
-      .attr("cy", (d) => projection(d.geometry.coordinates)[1])
-      .attr("r", 1)
-      .attr("stroke-width", 1)
-      .attr("fill", "red");
+      .attr("d", geoGenerator);
 
-    return () => svg.selectAll("circle.datacenter").remove();
+    return () => svg.selectAll("path.datacenter").remove();
   });
 </script>

@@ -18,45 +18,47 @@
   $effect(() => {
     if (!projection || features.length === 0) return;
 
-    const svg = select("#chart-container");
-    const tooltip = select("#tooltip");
+    const svg = select("#map-layers");
     const geoGenerator = geoPath(projection);
+    const groups = [
+      {
+        className: "land_visible_built",
+        features: features.filter(
+          (feature) =>
+            feature.properties.status !== "Planned" &&
+            feature.properties.status !== "Under Construction",
+        ),
+      },
+      {
+        className: "land_visible_planned",
+        features: features.filter(
+          (feature) => feature.properties.status === "Planned",
+        ),
+      },
+      {
+        className: "land_visible_planned",
+        features: features.filter(
+          (feature) => feature.properties.status === "Under Construction",
+        ),
+      },
+    ].filter((group) => group.features.length > 0);
 
     svg
       .selectAll("path.land_visible")
-      .data(features)
+      .data(
+        groups.map((group) => ({
+          type: "FeatureCollection",
+          features: group.features,
+          className: group.className,
+        })),
+      )
       .join("path")
+      .attr("class", (group) => `land_visible ${group.className}`)
       .attr("d", geoGenerator)
-      .attr("id", (d) => d.id)
-      .attr("class", (d) => {
-        const status = d.properties.status;
-        if (status === "Planned") {
-          return "land_visible_planned";
-        } else if (status === "Under Construction") {
-          return "land_visible_construction";
-        } else {
-          return "land_visible_built";
-        }
-      })
-      .attr("fill", "none")
-
-    svg
-      .selectAll("path.land_hidden")
-      .data(features)
-      .join("path")
-      .attr("d", geoGenerator)
-      .attr("class", "land_hidden")
-      .attr("stroke", "white")
-      .attr("fill", "none")
-      .attr("opacity", 0)
-      .attr("stroke-width", 3)
-      .on("mouseover", function (e, d) {})
-      .on("mousemove", function (e, d) {})
-      .on("mouseout", function (e, d) {});
+      .attr("fill", "none");
 
     return () => {
-      svg.selectAll("path").remove();
-      tooltip.style("display", "none");
+      svg.selectAll("path.land_visible").remove();
     };
   });
 </script>
