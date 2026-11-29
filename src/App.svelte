@@ -85,7 +85,7 @@
               <DataCenters projection={projection}/>
             {/if}
           </g>
-          <Zoom />
+          <Zoom projection={projection} width={width} height={height} />
         </svg>
         <div id="tooltip" class="tooltip"></div>
         <svg id="legend" class="legend"></svg>
