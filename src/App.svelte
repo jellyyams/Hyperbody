@@ -9,7 +9,7 @@
   import PlannedSubmarineCables from "./lib/components/PlannedSubmarineCables.svelte";
   import Legend from "./lib/components/Legend.svelte"; 
   import Zoom from "./lib/components/Zoom.svelte";
-  import data from "./lib/data/story.json";
+  import Story from "./lib/components/Story.svelte"; 
   import collage from "./assets/collage.png";
 
   let width = $state(0);
@@ -18,7 +18,6 @@
   let activeStep = $state(0);
   const padding_leftright = 10;
   const padding_topbottom = 50;
-  const storySteps = data.storySteps;
   let storyPanel;
 
   let projection = $derived.by(() => {
@@ -77,10 +76,10 @@
             <CablePaths {projection} />
             <Tooltip />
             {#if activeStep >= 2}
-              <Submarine projection={projection} allowHover={activeStep === 2} />
+              <Submarine projection={projection} allowHover={activeStep >= 1} />
             {/if}
             {#if activeStep >= 3}
-              <PlannedSubmarineCables projection={projection} allowHover={activeStep === 3}/>
+              <PlannedSubmarineCables projection={projection} allowHover={activeStep >=1}/>
             {/if}
             {#if activeStep >= 4}
               <DataCenters projection={projection}/>
@@ -95,20 +94,7 @@
     </div>
 
     <aside class="info_panel" bind:this={storyPanel}>
-      {#each storySteps as step, index}
-        <section
-          class="story-step"
-          class:active={activeStep === index}
-          data-step={index}
-          aria-current={activeStep === index ? "step" : undefined}
-        >
-          <h2>{step.title}</h2>
-          {#each step.paragraphs as p}
-            <p>{p}</p><br />
-          {/each}
-          <p class="notice">{step.notice}</p>
-        </section>
-      {/each}
+      <Story activeStep = {activeStep}/>
     </aside>
   </div>
 </main>
